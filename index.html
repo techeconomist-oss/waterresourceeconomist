@@ -172,8 +172,21 @@ section{padding:110px 5vw;max-width:1200px;margin:0 auto}
 .links a:hover{border-color:var(--aqua);transform:translateY(-3px);text-decoration:none}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50px}
 
+.cards2{grid-template-columns:repeat(2,1fr)}
+.card ul{list-style:none;transform:translateZ(20px)}
+.card li{color:var(--muted);font-size:.95rem;padding:7px 0 7px 18px;position:relative;border-top:1px solid var(--line)}
+.card li:first-child{border-top:none}
+.card li::before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;background:var(--aqua)}
+.pub-h{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:34px 0 16px}
+.pub .a{color:#cfe7eb;font-size:.9rem;margin:3px 0 2px}
+.pub .a b{color:var(--ink);font-weight:600}
+.pubs.collapsed .pub.more{display:none}
+.pub-more{margin-top:10px;cursor:pointer;font:inherit;font-weight:600}
+.pubs:not(.collapsed) .pub-more{display:none}
+@media (max-width:600px){.pubs .pub{grid-template-columns:1fr;gap:4px;padding:20px}.pubs .pub:hover{transform:none}}
 @media (max-width:960px){
-  .about-grid,.wd-hero,  .cards,.awards{grid-template-columns:1fr 1fr}
+  .about-grid,.wd-hero,.two,.contact{grid-template-columns:1fr}
+  .cards,.awards{grid-template-columns:1fr 1fr}
   .stats,.wd-feats{grid-template-columns:1fr 1fr}
   nav ul{display:none;position:absolute;top:100%;right:5vw;flex-direction:column;gap:14px;padding:20px 24px;background:rgba(3,24,32,.95);border:1px solid var(--line);border-radius:14px}
   nav ul.open{display:flex}
@@ -181,7 +194,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50
   .hero-grid{grid-template-columns:1fr;gap:34px}
   .portrait{order:-1;width:min(260px,62vw);justify-self:start}
   .hero{padding-top:100px}
-  .wd-hero,}
+  .wd-hero,.contact{padding:28px}
+}
 @media (max-width:600px){
   .cards,.awards,.stats,.wd-feats,.links{grid-template-columns:1fr}
   section{padding:80px 6vw}
@@ -206,6 +220,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50
     <li><a href="#journey">Journey</a></li>
     <li><a href="#watdimp">WatDIMP</a></li>
     <li><a href="#research">Research</a></li>
+    <li><a href="#policy">Policy</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -262,14 +277,12 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50
 
 <!-- EXPERTISE -->
 <section id="expertise">
-  <div class="sec-head reveal"><div class="num">02 — Expertise</div><h2>Where water, economics and institutions meet.</h2><p>Six connected areas run through his research, consultancy and teaching.</p></div>
-  <div class="cards">
-    <article class="card glass tilt reveal d1"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2.5c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg></div><h3>Water Resource Economics &amp; Policy</h3><p>Pricing, allocation and market-based instruments for efficient irrigation water use, and the water–energy nexus in agriculture.</p></article>
-    <article class="card glass tilt reveal d2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17c2 0 2-1.5 4.5-1.5S10 17 12 17s2-1.5 4.5-1.5S19 17 21 17"/><path d="M3 21c2 0 2-1.5 4.5-1.5S10 21 12 21s2-1.5 4.5-1.5S19 21 21 21"/><path d="M5 13l3-6 4 4 3-5 4 7"/></svg></div><h3>Tank Irrigation &amp; Institutions</h3><p>Tank cascades, storage performance and investment priorities for South India's traditional irrigation tanks under climate variability.</p></article>
-    <article class="card glass tilt reveal d3"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M7 6v3M12 6v3M17 6v3"/><path d="M7 12.5c.8 1 .8 2 0 3M12 12.5c.8 1 .8 2 0 3M17 12.5c.8 1 .8 2 0 3"/><path d="M3 20h18"/></svg></div><h3>Micro Irrigation</h3><p>Social cost–benefit analysis and adoption of drip irrigation, and its impact on farming systems and resource use.</p></article>
-    <article class="card glass tilt reveal d1"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 19l6-9 4 5 3-4 7 8z"/><circle cx="17" cy="6" r="2"/></svg></div><h3>Watershed Impact Assessment</h3><p>Methods and models for evaluating watershed programmes, including PMKSY, IWMP and NABARD projects across Tamil Nadu.</p></article>
-    <article class="card glass tilt reveal d2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 8-7 0 5-3 8-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 6 7 5.5z"/></svg></div><h3>Ecosystem Services Valuation</h3><p>Theory and applied methods for valuing nature, from mangroves to organic farming, and their use in agricultural policy.</p></article>
-    <article class="card glass tilt reveal d3"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 16a4 4 0 0 1 .5-8 5.5 5.5 0 0 1 10.6 1.5A3.5 3.5 0 0 1 17 16z"/><path d="M8 19l-1 2M12 19l-1 2M16 19l-1 2"/></svg></div><h3>Climate Adaptation &amp; Risk</h3><p>Climate variability, drought proofing, climate risk insurance, climate-resilient villages and methane reduction in rice farming systems.</p></article>
+  <div class="sec-head reveal"><div class="num">02 — Expertise</div><h2>Where water, economics and institutions meet.</h2></div>
+  <div class="cards cards2">
+    <article class="card glass tilt reveal d1"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2.5c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg></div><h3>Water Resource Economics and Policy</h3><ul><li>Water governance and institutions</li><li>Water pricing, allocation and market-based instruments; the water–energy–food nexus in agriculture</li><li>Sustainable tank management: tank cascades, tank performance and investment priorities</li><li>Adoption and impacts of water management technologies; social cost–benefit analysis of micro irrigation</li></ul></article>
+    <article class="card glass tilt reveal d2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 19l6-9 4 5 3-4 7 8z"/><circle cx="17" cy="6" r="2"/></svg></div><h3>Impact Assessment</h3><ul><li>Methods and models for assessing the impact of development projects, including rural infrastructure, irrigation and watershed projects</li><li>Impact assessment of technologies</li></ul></article>
+    <article class="card glass tilt reveal d1"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 11c0-4 3-7 8-7 0 5-3 8-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 6 7 5.5z"/></svg></div><h3>Ecosystem Services and Valuation</h3><ul><li>Theory and applied methods for valuing nature</li><li>Valuation across ecosystems, from forests to agro-ecosystems</li><li>Ecosystem services-based approaches in agricultural policy making</li></ul></article>
+    <article class="card glass tilt reveal d2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 16a4 4 0 0 1 .5-8 5.5 5.5 0 0 1 10.6 1.5A3.5 3.5 0 0 1 17 16z"/><path d="M8 19l-1 2M12 19l-1 2M16 19l-1 2"/></svg></div><h3>Climate Change Research</h3><ul><li>Climate variability and drought proofing</li><li>Climate risk and climate finance</li><li>Climate-resilient villages</li><li>Methane reduction in rice farming systems</li><li>TOA-MD models</li></ul></article>
   </div>
 </section>
 
@@ -324,32 +337,43 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50
 
 <!-- RESEARCH & POLICY -->
 <section id="research">
-  <div class="sec-head reveal"><div class="num">05 — Research &amp; Policy</div><h2>Evidence that shaped decisions.</h2><p>Fifty-five research projects with international, national and state agencies, mobilising ₹4,847 lakh, along with 11 policy documents and 6 policy briefs for the Government of Tamil Nadu and national institutions.</p></div>
+  <div class="sec-head reveal"><div class="num">05 — Research Projects</div><h2>Select research projects.</h2></div>
   <div class="two">
     <div class="list glass reveal d1">
-      <h3>Selected research projects</h3>
+      <h3>As Principal Investigator</h3>
       <ul>
-        <li>Centre of Excellence on Climate and Disaster Resilient Agriculture (2024–2029)<small>Department of Science and Technology, GoI · ₹729.9 lakh · Co-Investigator</small></li>
-        <li>Building and Scaling up Climate Resilient Villages in Tamil Nadu (2024–2026)<small>Department of Agriculture and Farmers Welfare, GoTN · ₹292.6 lakh · Co-Investigator</small></li>
-        <li>Methane Reduction in Rice Farming Systems in Tamil Nadu (2024–2026)<small>IFPRI, Washington DC · farmer trainings in 20 villages across 14 districts</small></li>
-        <li>Endline Evaluation of the Watershed Development and Springshed Components of PMKSY 2.0 (2026–2027)<small>Tamil Nadu Watershed Development Agency</small></li>
-        <li>Innovative Climate Risk Insurance (2021–2023)<small>Indo-German bilateral project, GIZ · ₹250 lakh · Co-Investigator</small></li>
-        <li>Economic Inquiry into Collective Action and Household Behaviour in Micro Watersheds<small>SANDEE, Nepal</small></li>
-        <li>Developing a Computer-based Model for Impact Assessment of Watershed Development<small>Department of Science and Technology, GoI</small></li>
-        <li>Rainfall and Tank Storage: The Tank Cascade Approach in Tamil Nadu<small>NABARD</small></li>
+        <li>Methane Reduction in Rice Farming Systems in Tamil Nadu<small>International Food Policy Research Institute (IFPRI), Washington DC, USA · 2024–2026</small></li>
+        <li>AgroAdapt Climate Risk Tool for the Indian Rice Value Chain (WRI-AgriAdapt)<small>World Resources Institute (WRI) · 2024–2025</small></li>
+        <li>Comprehensive Assessment Study of TNIAMP Interventions in Tamil Nadu<small>MDPU Unit, Government of Tamil Nadu, Chennai · 2024–2025</small></li>
+        <li>Rainfall and Tank Storage: Relooking the Tank Performance with Time-Tested Tank Storage Pattern using the Tank Cascade Approach in Tamil Nadu<small>National Bank for Agriculture and Rural Development (NABARD), Mumbai · 2022–2024</small></li>
+        <li>Micro Irrigation in Tamil Nadu: An Analysis of Issues, Potentials and Strategies<small>State Development Policy Council (SDPC), Government of Tamil Nadu, Chennai · 2021–2022</small></li>
+        <li>Impact Evaluation of Watershed Development Projects implemented under PMKSY (erstwhile IWMP) during 2009-10, 2011-12 and 2014-15<small>Tamil Nadu Watershed Development Agency (TAWDEVA), Chennai · 2020–2022</small></li>
+        <li>Supply and Demand for Public Goods: The Case of Municipal–Environmental Services from Urban Lakes (Tanks) in Coimbatore District<small>The Nature Conservancy (TNC), USA · 2019–2020</small></li>
+        <li>Resource Use Planning for Sustainable Agriculture<small>ICAR-National Institute of Agricultural Economics and Policy Research (NIAP), New Delhi · 2017–2021</small></li>
+        <li>Adapting to Climate Change in Urbanising Watersheds<small>Ashoka Trust for Research in Ecology and the Environment (ATREE), Bengaluru · 2013–2016</small></li>
+        <li>Developing a Computer-based Model for Impact Assessment of Watershed Development and Building Capacity in Tamil Nadu<small>Department of Science and Technology, Government of India, New Delhi · 2013–2015</small></li>
+        <li>Climate Variability and Tank Irrigation Management in Tamil Nadu: An Economic Inquiry into Impacts, Adaptation, Issues and Policies<small>State Land Use Research Board, State Planning Commission, Government of Tamil Nadu · 2013–2014</small></li>
+        <li>Linkages between Agriculture and Industry in India<small>Institute of Developing Economies (IDE), Chiba, Japan · 2012–2013</small></li>
+        <li>The Use of ICT among Rural Poor and Agricultural Communities in Western Tamil Nadu<small>Monash University, Malaysia · 2011</small></li>
+        <li>Risk Assessment and Insurance Products for Agriculture<small>ICAR-National Agricultural Innovation Project (NAIP) · 2008–2012</small></li>
+        <li>Role of Watershed Institutions in Mitigating Poverty: An Economic Analysis of Determinants and Impact of Self-Help Group Institutions across Activities in Micro Watersheds<small>Global Development Network (GDN) · 2006–2008</small></li>
+        <li>Economic Inquiry into Collective Action and Household Behaviour in Micro Watersheds<small>South Asian Network for Development and Environmental Economics (SANDEE), Nepal · 2004–2007</small></li>
       </ul>
     </div>
     <div class="list glass reveal d2">
-      <h3>Selected policy work</h3>
+      <h3>As Co-Investigator</h3>
       <ul>
-        <li>Draft Land Use Policy 2025<small>Agriculture &amp; Farmers Welfare Department, Government of Tamil Nadu</small></li>
-        <li>Policy Dissemination Workshop on Methane Reduction in Rice Farming Systems (2026)<small>Tamil Nadu Rice Research Institute, Aduthurai</small></li>
-        <li>The Indian Seed Industry: Policy Interventions and Strategic Directions (2026)<small>CARDS Policy Brief</small></li>
-        <li>Bridging the Farm Mechanisation Gap of Smallholders (2026)<small>CARDS Policy Brief</small></li>
-        <li>Future of Tank Irrigation in Tamil Nadu: Investment Priorities and Implementation Strategies (2024)<small>NABARD</small></li>
-        <li>Strategic Plans for the Agriculture Sector of Tamil Nadu, 2023-24 to 2026-27<small>Supervising Officer, Government of Tamil Nadu</small></li>
-        <li>Micro Irrigation in Tamil Nadu: Issues, Potentials and Strategies (2022)<small>CARDS Policy Brief</small></li>
-        <li>Why Does Community Participation Fail after the State Withdraws? (2007)<small>SANDEE Policy Brief</small></li>
+        <li>Centre of Excellence on Climate and Disaster Resilient Agriculture<small>Department of Science and Technology (CCP-NMSKCC-CEST Division), Government of India · ₹729.94 lakh · 2024–2029</small></li>
+        <li>Building and Scaling up Climate Resilient Villages in Tamil Nadu (TNCRV)<small>Department of Agriculture and Farmers Welfare, Government of Tamil Nadu · ₹292.6 lakh · 2024–2026</small></li>
+        <li>Enhancing the Learning Outcome, Employability and Entrepreneurial Skills of Farm Graduates through Excellence in Education<small>ICAR-National Agricultural Higher Education Project (NAHEP), New Delhi · 2019–2025</small></li>
+        <li>Evolving Climate Resilient Farming Systems in South India through Integrated Modelling, Adaptation and Stakeholder Participation (AgMIP Phase II)<small>AgMIP (DFID, USDA) through ICRISAT · 2015–2017</small></li>
+        <li>Impact Evaluation of Educational Infrastructure Projects Supported under NABARD-RIDF in Tamil Nadu<small>National Bank for Agriculture and Rural Development (NABARD), Chennai · 2013–2015</small></li>
+        <li>Impact Evaluation of Irrigation Projects<small>National Bank for Agriculture and Rural Development (NABARD), Chennai · 2013–2015</small></li>
+        <li>Integrated Assessment of Climate Change Impacts on Principal Crops and Farm Household Incomes in Southern India<small>AgMIP (DFID, USDA) through ICRISAT · 2012–2014</small></li>
+        <li>Comprehensive Assessment of Watershed Development Programmes in Tamil Nadu<small>State Planning Commission – State Land Use Board, Chennai · 2008–2009</small></li>
+        <li>Innovations in the Conservation and Sustainable Management of Water Resources: The Role of Water Rights, Gender and Institutional Environment in South India<small>International Foundation for Science, Sweden · 2007–2009</small></li>
+        <li>Suggestions for Water Sharing in Kappiyampuliyur and Vakkur Tanks (Villupuram District) and Chengam Tank (Tiruvannamalai District)<small>Institute for Water Studies, Chennai · 2003–2004</small></li>
+        <li>Tank Irrigation Management: Institutional Landscape and Roles with Panchayats in Tamil Nadu<small>Ford Foundation, New Delhi · 2001–2003</small></li>
       </ul>
     </div>
   </div>
@@ -358,25 +382,102 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50
   </div>
 </section>
 
+<!-- POLICY -->
+<section id="policy">
+  <div class="sec-head reveal"><div class="num">06 — Policy</div><h2>Select policy support.</h2></div>
+  <div class="two">
+    <div class="list glass reveal d1">
+      <h3>Policy documents</h3>
+      <ul>
+        <li>Draft Land Use Policy 2025 (2025)<small>Agriculture and Farmers Welfare Department, Government of Tamil Nadu</small></li>
+        <li>Strategies to Increase Farmers’ Share in Consumers’ Price for Agricultural and Horticultural Commodities in Tamil Nadu (2024)<small>Agriculture and Farmers Welfare Department, Government of Tamil Nadu</small></li>
+        <li>Future of Tank Irrigation in Tamil Nadu: Investment Priorities and Implementation Strategies (2024)<small>National Bank for Agriculture and Rural Development (NABARD), Mumbai</small></li>
+        <li>State Agricultural Policy (2023)<small>Agriculture and Farmers Welfare Department, Government of Tamil Nadu</small></li>
+        <li>Drought Proofing Strategies by Farmers in Southern India (2017)<small>Water Policy Research Highlight 04-2017, IWMI-Tata Water Policy Program</small></li>
+      </ul>
+    </div>
+    <div class="list glass reveal d2">
+      <h3>Policy briefs</h3>
+      <ul>
+        <li>Do Institutions Matter in Poverty Reduction? Evidence from Self-Help Group Institutions across Micro Watersheds in Southern India (2008)<small>Tamil Nadu Agricultural University with the Global Development Network (GDN)</small></li>
+        <li>Why Does Community Participation Fail after the State Withdraws? Understanding Watershed Management in Tamil Nadu (2007)<small>SANDEE Policy Brief No. 21-07, Nepal</small></li>
+        <li>Resource Use Planning for Sustainable Agriculture<small>Tamil Nadu Agricultural University, Coimbatore</small></li>
+        <li>Micro Irrigation in Tamil Nadu: Issues, Potentials and Strategies<small>CARDS AgEcon Policy Brief No. 3, Tamil Nadu Agricultural University</small></li>
+      </ul>
+    </div>
+    <div class="list glass reveal d1">
+      <h3>Policy consultation</h3>
+      <ul>
+        <li>Supervising Officer, Strategic Plan for the Agriculture Sector of Tamil Nadu, 2023-24 to 2026-27<small>Agriculture and Farmers Welfare Department, Government of Tamil Nadu</small></li>
+        <li>Member, Committee for the Creation of a Budget Cell in the Agriculture and Farmers’ Welfare Department (July 2021)<small>Secretariat, Government of Tamil Nadu</small></li>
+        <li>Member, Committee to Assess the Feasibility of Value Addition (February–March 2025)<small>Directorate of Agricultural Marketing and Agribusiness, Government of Tamil Nadu</small></li>
+        <li>Member, Scale of Finance Committee<small>Government of Tamil Nadu</small></li>
+        <li>Member, Sub-Committee for the Land Use Policy of Tamil Nadu<small>Agriculture and Farmers Welfare Department, Government of Tamil Nadu</small></li>
+      </ul>
+    </div>
+    <div class="list glass reveal d2">
+      <h3>Policy dissemination workshops and dialogues</h3>
+      <ul>
+        <li>Policy Dissemination and Advocacy Workshop on Methane Reduction in Rice Farming Systems in Tamil Nadu<small>19–20 June 2026 · Tamil Nadu Rice Research Institute, Aduthurai</small></li>
+        <li>28 expert consultation meetings across districts on Keeping Farmers in Farming: Strategies to Increase Farm Income to ₹2.5 lakh per hectare per year<small>Districts of Tamil Nadu</small></li>
+        <li>Round Table Policy Dialogue on the Coconut Sector: Production, Marketing, Value Addition and Policies<small>5 November 2022 · Pollachi Chamber of Commerce and Industry, Pollachi</small></li>
+        <li>Policy Dissemination and Advocacy Workshop on Resource Use Planning for Sustainable Agriculture<small>24 January 2020</small></li>
+        <li>Policy Dissemination and Advocacy Workshop on Water in the Noyyal Sub-basin: Status, Concerns and Future under Climate Change<small>26 July 2016 · TNAU, Coimbatore · ATREE-funded project</small></li>
+        <li>Expert Consultation on Water Management in the Noyyal Basin<small>24 September 2013 · project on Adapting to Climate Change in Urbanising Watersheds</small></li>
+        <li>Policy Dissemination and Advocacy Workshop on Risk Assessment and Insurance Products for Agriculture<small>28 December 2011 · CARDS, TNAU, Coimbatore</small></li>
+        <li>Policy Workshop with the Global Development Network on the Role of Watershed Institutions in Mitigating Poverty: Self-Help Group Institutions across Micro Watersheds in Tamil Nadu<small>8 September 2008 · CARDS, TNAU, Coimbatore</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- PUBLICATIONS -->
 <section id="publications" class="pubs">
-  <div class="sec-head reveal"><div class="num">06 — Publications</div><h2>Selected writing.</h2><p>Books, journal articles, book chapters, working papers and manuals across water, watersheds and ecosystem economics.</p></div>
-  <div class="pub glass reveal"><div class="y">2026</div><div><div class="t">Social benefit–cost analysis of private investment in drip irrigation</div><div class="j">with G. Kaviya · International Journal of Research in Agronomy</div></div></div>
-  <div class="pub glass reveal"><div class="y">2026</div><div><div class="t">Factors Influencing Agricultural Greenhouse Gas Emission: An Econometric Analysis</div><div class="j">with G. Kaviya · International Journal of Environment and Climate Change, 16(4)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2022</div><div><div class="t">Ecosystem Valuation: Theory, Analytical Methods and Applications</div><div class="j">with P. Indira Devi · Scientific Publishers, Jodhpur (book)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2020</div><div><div class="t">Why should farmers invest in wells when irrigation tanks underperform? Evidence from South Indian tank commands</div><div class="j">with K. Palanisami · Agricultural Economics Research Review, 33(2)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2019</div><div><div class="t">Managing the Water–Energy Nexus in Agriculture: Adoption of Water Management Technologies</div><div class="j">with K. Palanisami · Economic and Political Weekly, 54(14)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2011</div><div><div class="t">Can Drip Irrigation Technology be Socially Beneficial? Evidence from Southern India</div><div class="j">with K. Palanisami · Water Policy, 13</div></div></div>
-  <div class="pub glass reveal"><div class="y">2011</div><div><div class="t">An Inquiry into Collective Action and Sustainable Participatory Watershed Management</div><div class="j">Water International, 36(3)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2010</div><div><div class="t">Institutions and Poverty Reduction: Empirical Evidence from Watershed Institutions in Southern India</div><div class="j">LAP Lambert Academic Publishing (book)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2009</div><div><div class="t">A Manual on Watershed Impact Assessment</div><div class="j">with K. Palanisami and S.P. Wani · ICRISAT and IWMI-Tata Water Policy Programme</div></div></div>
-  <div class="pub glass reveal"><div class="y">2006</div><div><div class="t">Impact Assessment of Watershed Development: Issues, Methods and Experiences</div><div class="j">with K. Palanisami (eds.) · Associated Publishing Company, New Delhi (book)</div></div></div>
-  <div class="pub glass reveal"><div class="y">2002</div><div><div class="t">Watershed Management: Issues and Policies for the 21st Century</div><div class="j">with K. Palanisami and B. Chandrasekaran (eds.) · Associated Publishing Company, New Delhi (book)</div></div></div>
+  <div class="sec-head reveal"><div class="num">07 — Publications</div><h2>Select publications.</h2></div>
+  <h3 class="pub-h reveal">Books</h3>
+  <div class="pub glass reveal"><div class="y">2022</div><div><div class="t">Ecosystem Valuation: Theory, Analytical Methods and Applications</div><div class="a"><b>D. Suresh Kumar</b> and P. Indira Devi</div><div class="j">Scientific Publishers, Jodhpur</div></div></div>
+  <div class="pub glass reveal"><div class="y">2022</div><div><div class="t">Methods and Tools for Assessing the Impact of Climate Change in Agriculture</div><div class="a">V. Geethalakshmi, <b>D. Suresh Kumar</b>, V. Saravanakumar, R. Gowtham, K. Senthilraja and N. Venkatesa Palanichamy</div><div class="j">Tamil Nadu Agricultural University, Coimbatore</div></div></div>
+  <div class="pub glass reveal"><div class="y">2020</div><div><div class="t">Enhancing Reliability and Quality of Data: Agricultural Production Technologies for Field Functionaries</div><div class="a"><b>D. Suresh Kumar</b>, V. Karthick and K.R. Ashok (eds.)</div><div class="j">Tamil Nadu Agricultural University, Coimbatore</div></div></div>
+  <div class="pub glass reveal"><div class="y">2010</div><div><div class="t">Institutions and Poverty Reduction: Empirical Evidence from Watershed Institutions in Southern India</div><div class="a"><b>D. Suresh Kumar</b></div><div class="j">LAP Lambert Academic Publishing, Germany</div></div></div>
+  <div class="pub glass reveal"><div class="y">2006</div><div><div class="t">Impact Assessment of Watershed Development: Issues, Methods and Experiences</div><div class="a">K. Palanisami and <b>D. Suresh Kumar</b> (eds.)</div><div class="j">Associated Publishing Company, New Delhi</div></div></div>
+  <div class="pub glass reveal"><div class="y">2002</div><div><div class="t">Watershed Management: Issues and Policies for the 21st Century</div><div class="a">K. Palanisami, <b>D. Suresh Kumar</b> and B. Chandrasekaran (eds.)</div><div class="j">Associated Publishing Company, New Delhi</div></div></div>
+  <h3 class="pub-h reveal">Peer-reviewed journal articles</h3>
+  <div class="pub glass reveal"><div class="y">2026</div><div><div class="t">Promoting Climate-Resilient Rice Production through Payment for Ecosystem Services: A Review of Institutional Pathways, Governance Challenges and Design Options</div><div class="a">G. Kaviya, <b>D. Suresh Kumar</b>, S. Chandra Babu, V. Saravanakumar, M. Vijaya Bhama, R. Kalpana and D. Selvi</div><div class="j">Applied Ecology and Environmental Research, 24(5): 11053–11083</div></div></div>
+  <div class="pub glass reveal"><div class="y">2026</div><div><div class="t">Exploring the Temporal Dynamics of Extreme Weather Events in the River Basin</div><div class="a">P. Ponnuchakkammal, A. Raviraj, <b>D. Suresh Kumar</b>, Balaji Kannan, C.S. Sumathi, K. Boomiraj, K. Arunadevi and S. Vishnu Shankar</div><div class="j">Theoretical and Applied Climatology, 157: 146 · <a href="https://rdcu.be/e4jWf" target="_blank" rel="noopener">Link</a></div></div></div>
+  <div class="pub glass reveal"><div class="y">2026</div><div><div class="t">Agroecological Assessment of Silvi-Horticultural Land-Use Systems in Theni District, Tamil Nadu: Economic Performance and Ecosystem Services</div><div class="a">S.N. Suvethiga, <b>D. Suresh Kumar</b>, A. Vidhyavathi, M.P. Divya and M. Vijayabhama</div><div class="j">Plant Science Today, 13(sp5): 1–9 · <a href="https://doi.org/10.14719/pst.16450" target="_blank" rel="noopener">Link</a></div></div></div>
+  <div class="pub glass reveal"><div class="y">2025</div><div><div class="t">Investigation of Forest Fluvial Geomorphological Parameters through Geospatial and Machine Learning Approach for Efficient Watershed Management</div><div class="a">P. Ponnuchakkammal, A. Raviraj, <b>D. Suresh Kumar</b>, Balaji Kannan, C.S. Sumathi and K. Boomiraj</div><div class="j">Geomorphology, 471: 1–18 · <a href="https://doi.org/10.1016/j.geomorph.2024.109561" target="_blank" rel="noopener">Link</a></div></div></div>
+  <div class="pub glass reveal"><div class="y">2025</div><div><div class="t">Machine Learning-Based Spatial Rice Yield Estimation by Assimilation of SAR and Optical Remote Sensing Products</div><div class="a">S. Satheesh, Sellaperumal Pazhanivelan, <b>D. Suresh Kumar</b>, Ragunath Kaliaperumal, R. Kumaraperumal, A.P. Sivamurugan, D. Muthumanickam, N.S. Sudarmanian and Sakthivel Sivakumar</div><div class="j">Singapore Journal of Tropical Geography</div></div></div>
+  <div class="pub glass reveal"><div class="y">2024</div><div><div class="t">Balancing Nets and Lives: A Socio-Ecological Analysis of Sustainable Fisheries on the Indian Coast of the Gulf of Mannar</div><div class="a">D. Saha, <b>D. Suresh Kumar</b>, P. Krishnan, R. Mukherjee, A. Vidhyavathi, M. Maheswari and M. Vijayabhama</div><div class="j">Sustainability, 16: 8738 · <a href="https://doi.org/10.3390/su16208738" target="_blank" rel="noopener">Link</a></div></div></div>
+  <div class="pub glass reveal"><div class="y">2024</div><div><div class="t">Are Institutional Innovations Helpful in Reducing Transaction Costs? An Empirical Analysis of Agri-Based Farmer Producer Companies (FPCs) in Kerala, India</div><div class="a">K.M. Divya, <b>D. Suresh Kumar</b>, A. Vidhyavathi, S.C. Babu, K. Uma, B. Kannan and M.K. Kalarani</div><div class="j">Plant Science Today, 11(sp4): 1–8 · <a href="https://doi.org/10.14719/pst.5866" target="_blank" rel="noopener">Link</a></div></div></div>
+  <div class="pub glass reveal"><div class="y">2021</div><div><div class="t">Groundwater Utilisation and Distributional Inequality in India: A Spatio-Temporal Analysis</div><div class="a">S. Kiruthika and <b>D. Suresh Kumar</b></div><div class="j">Indian Journal of Agricultural Economics, 76(4): 605–619</div></div></div>
+  <div class="pub glass reveal"><div class="y">2021</div><div><div class="t">Understanding Cultural Ecosystem Services of Multifunctional Agroforestry: A Study from the Foothills of the Nilgiris, Western Ghats, India</div><div class="a">A. Keerthika, K.T. Parthiban and <b>D. Suresh Kumar</b></div><div class="j">Current Science, 121(12): 1610–1618</div></div></div>
+  <div class="pub glass reveal"><div class="y">2020</div><div><div class="t">Why Should Farmers Invest in Wells When Irrigation Tanks Underperform? The Evidence from South Indian Tank Commands</div><div class="a"><b>D. Suresh Kumar</b> and K. Palanisami</div><div class="j">Agricultural Economics Research Review, 33(2): 161–176</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2020</div><div><div class="t">Trends and Effects of Rainfall on Groundwater Recharge in Namakkal District of Tamil Nadu: Analysis Using the Mann–Kendall Test and Transfer Function Model</div><div class="a">B. Kavitha and <b>D. Suresh Kumar</b></div><div class="j">Agricultural Economics Research Review, 33: 119–126</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2019</div><div><div class="t">Managing the Water–Energy Nexus in Agriculture: Adoption of Water Management Technologies</div><div class="a"><b>D. Suresh Kumar</b> and K. Palanisami</div><div class="j">Economic and Political Weekly, 54(14): 43–49</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2019</div><div><div class="t">Doubling India’s Farm Incomes: Paying Farmers for Ecosystem Services, Not Just Crops</div><div class="a">Lalit Kumar, M. Manjula, Ramachandra Bhatta, L. Venkatachalam, <b>D. Suresh Kumar</b>, P. Indira Devi and Pranab Mukhopadhyay</div><div class="j">Economic and Political Weekly, 54(23): 43–49</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2017</div><div><div class="t">Payment for Ecosystem Services: Guaranteed Farm Income and Sustainable Agriculture</div><div class="a">P. Indira Devi, Lalit Kumar, <b>D. Suresh Kumar</b>, M. Manjula, Pranab Mukhopadhyay, P. Raghu, Devinder Sharma, R. Sridhar and L. Venkatachalam</div><div class="j">Economic and Political Weekly, 52(17): 12–14</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2016</div><div><div class="t">Can Intermediate Water Storage Structures Mitigate Impact of Climate Variability? Some Evidence from Tank Command Areas in Southern India</div><div class="a"><b>D. Suresh Kumar</b> and R. Senthil Kumar</div><div class="j">Bangladesh Development Studies, 34: 105–120</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2015</div><div><div class="t">Managing Water Management Research: Analysis of Four Decades of Research and Outreach Programmes in India</div><div class="a">K. Palanisami, <b>D. Suresh Kumar</b>, R.P.S. Malik, S. Raman, G. Kar and Kadiri Mohan</div><div class="j">Economic and Political Weekly, 50(26 &amp; 27): 33–43</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2014</div><div><div class="t">Enhancing the Crop Yield through Capacity Building Programme: Application of Double Difference Method for Evaluation of Drip Capacity Building Program in Tamil Nadu State, India</div><div class="a">K. Palanisami, C.R. Ranganathan, <b>D. Suresh Kumar</b> and R.P.S. Malik</div><div class="j">Agricultural Sciences, 5(1): 33–42</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2012</div><div><div class="t">Adoption of Drip Irrigation System in India: Some Experience and Evidence</div><div class="a"><b>D. Suresh Kumar</b></div><div class="j">Bangladesh Development Studies, 35(1): 61–78</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2012</div><div><div class="t">Do Investments in Water Management Research Pay? An Analysis of Water Management Research in India</div><div class="a">K. Palanisami, K.R. Kakumanu, <b>D. Suresh Kumar</b>, S. Chellamuthu, B. Chandrasekaran, C.R. Ranganathan and Mark Giordano</div><div class="j">Water Policy, 14: 594–612</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2011</div><div><div class="t">Can Drip Irrigation Technology be Socially Beneficial? Evidence from Southern India</div><div class="a"><b>D. Suresh Kumar</b> and K. Palanisami</div><div class="j">Water Policy, 13: 571–587</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2011</div><div><div class="t">An Inquiry into Collective Action and Sustainable Participatory Watershed Management: Evidence from Southern India</div><div class="a"><b>D. Suresh Kumar</b></div><div class="j">Water International, 36(3): 370–385</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2011</div><div><div class="t">An Analysis of Farmers’ Perception and Awareness Towards Crop Insurance as a Tool for Risk Management in Tamil Nadu</div><div class="a"><b>D. Suresh Kumar</b>, B.C. Barah, C.R. Ranganathan, R. Venkatram, S. Gurunathan and S. Thirumoorthy</div><div class="j">Agricultural Economics Research Review, 24: 37–46</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2011</div><div><div class="t">Impact Analysis of Informal Women Groups (Self-Help Groups) in Poverty Reduction through Watershed Management in Southern India</div><div class="a"><b>D. Suresh Kumar</b> and Venugopalan Puhazhendhi</div><div class="j">Korean Journal of Agricultural Management and Policy, 38(3): 403–423</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2010</div><div><div class="t">Impact of Drip Irrigation on Farming System: Evidences from Southern India</div><div class="a"><b>D. Suresh Kumar</b> and K. Palanisami</div><div class="j">Agricultural Economics Research Review, 23: 265–272</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2009</div><div><div class="t">An Economic Inquiry into Collective Action and Household Behaviour in Watershed Management</div><div class="a"><b>D. Suresh Kumar</b> and K. Palanisami</div><div class="j">Indian Journal of Agricultural Economics, 64(1): 108–123</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2009</div><div><div class="t">Participation in Self-Help Group Activities and its Impacts: Evidence from South India</div><div class="a"><b>D. Suresh Kumar</b></div><div class="j">Bangladesh Development Studies, 32(3): 1–18</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2009</div><div><div class="t">Farmers’ Willingness to Pay for Irrigation Water: A Case of Tank Irrigation System in South India</div><div class="a">C. Karthikeyan, <b>D. Suresh Kumar</b> and K. Palanisami</div><div class="j">Water, 1: 5–18</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2009</div><div><div class="t">Impacts of Watershed Development Programmes: Experiences and Evidences from Tamil Nadu</div><div class="a">K. Palanisami and <b>D. Suresh Kumar</b></div><div class="j">Agricultural Economics Research Review, 22: 387–396</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2009</div><div><div class="t">Evaluation of Watershed Development Programmes in India Using the Economic Surplus Method</div><div class="a">K. Palanisami, <b>D. Suresh Kumar</b>, S.P. Wani and Mark Giordano</div><div class="j">Agricultural Economics Research Review, 22: 197–207</div></div></div>
+  <div class="pub glass reveal more"><div class="y">2003</div><div><div class="t">Modelling Household Economy of Agroforestry Based Resource Poor Farmers: A Case of Silvipasture System</div><div class="a"><b>D. Suresh Kumar</b> and C. Ramasamy</div><div class="j">Indian Journal of Agricultural Economics, 58(4): 669–694</div></div></div>
+  <button class="btn ghost pub-more" id="pubMore" type="button">Show all 30 articles</button>
 </section>
 
 <!-- AWARDS -->
 <section id="awards">
-  <div class="sec-head reveal"><div class="num">07 — Recognition</div><h2>Awards and honours.</h2></div>
+  <div class="sec-head reveal"><div class="num">08 — Recognition</div><h2>Awards and honours.</h2></div>
   <div class="awards">
     <div class="award glass reveal hl"><div class="y">2026</div><h4>ISSCA Global Award</h4><p>ICRISAT Centre of Excellence for South-South Cooperation in Agriculture, for the TNAU–FPO Linkage (TFL) Programme · presented at the Dryland Congress, NASC, New Delhi</p></div>
     <div class="award glass reveal hl"><div class="y">2026</div><h4>Fellow, AGGS</h4><p>Association of Global Groundwater Scientists · conferred at the 6th Indian National Groundwater Conference, IIT (ISM) Dhanbad</p></div>
@@ -403,7 +504,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 5vw 50
 <section id="contact">
   <div class="contact glass reveal">
     <div>
-      <div class="sec-head" style="margin-bottom:0"><div class="num">08 — Contact</div></div>
+      <div class="sec-head" style="margin-bottom:0"><div class="num">09 — Contact</div></div>
       <h2>Let's talk water, watersheds and policy.</h2>
       <address>
         Director, Centre for Agricultural and Rural Development Studies<br>
@@ -597,6 +698,10 @@ if(pf&&!reduce&&matchMedia('(hover:hover)').matches){
   addEventListener('pointermove',function(e){var r=pf.getBoundingClientRect(),x=(e.clientX-(r.left+r.width/2))/innerWidth,y=(e.clientY-(r.top+r.height/2))/innerHeight;
     pf.style.transform='rotateY('+(x*22)+'deg) rotateX('+(-y*22)+'deg)';},{passive:true});
 }
+
+// publications: show all
+var pm=document.getElementById('pubMore'), ps=document.getElementById('publications');
+if(pm&&ps){ps.classList.add('collapsed');pm.addEventListener('click',function(){ps.classList.remove('collapsed');ps.querySelectorAll('.pub.more').forEach(function(p){p.classList.add('in');});});}
 
 })();
 </script>
